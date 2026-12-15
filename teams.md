@@ -33,7 +33,7 @@ And for group chats:
 
 References:
 
-* [Hide, unhide, mute, pin, or mark a chat as unread in Microsoft Teams](https://support.microsoft.com/en-au/office/hide-unhide-mute-or-pin-a-chat-in-microsoft-teams-9aee02ef-713d-495b-8a73-9762d8e4b066)
+* [Microsoft Teams help & learning](https://support.microsoft.com/en-us/teams/)
 
 ## Test calls
 
